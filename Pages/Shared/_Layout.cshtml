@@ -1,0 +1,31 @@
+@model ArsMagnaOrgani.Pages.IndexModel
+<!DOCTYPE html>
+<html lang="@Model.Language">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ars Magna Organi 2026</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="topbar">
+        <span class="brand">Ars Magna Organi</span>
+        <nav class="nav">
+            <a href="#hero">@Model.T("navHero")</a>
+            <a href="#cities">@Model.T("navCities")</a>
+            <a href="#program">@Model.T("navProgram")</a>
+            <a href="#gallery">@Model.T("navGallery")</a>
+            <a href="#contacts">@Model.T("navContacts")</a>
+        </nav>
+        <div class="langs" aria-label="@Model.T("langLabel")">
+            <a asp-page="/Index" asp-route-lang="be" class="@(Model.Language == "be" ? "active" : "")">BE</a>
+            <a asp-page="/Index" asp-route-lang="ru" class="@(Model.Language == "ru" ? "active" : "")">RU</a>
+            <a asp-page="/Index" asp-route-lang="en" class="@(Model.Language == "en" ? "active" : "")">EN</a>
+        </div>
+    </header>
+    <main>
+        @RenderBody()
+    </main>
+    <footer>@Model.T("footer")</footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Ars Magna Organi 2026";
+}
+
+<section id="hero" class="hero">
+    <div class="hero-cities">
+        @foreach (var city in Model.Cities)
+        {
+            <span class="city-stripe">@city.City</span>
+        }
+    </div>
+    <div class="hero-content">
+        <h1 class="hero-title">Ars Magna Organi<br />2026</h1>
+        <span class="hero-accent"></span>
+    </div>
+</section>
+
+<section id="cities">
+    <h2>@Model.T("citiesTitle")</h2>
+    <p class="section-hint">@Model.T("citiesHint")</p>
+    <div class="city-grid">
+        @foreach (var city in Model.Cities)
+        {
+            <div class="city-card">@city.City</div>
+        }
+    </div>
+</section>
+
+<section id="program">
+    <h2>@Model.T("programTitle")</h2>
+    <p class="section-hint">@Model.T("programHint")</p>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>@Model.T("colDate")</th>
+                    <th>@Model.T("colTime")</th>
+                    <th>@Model.T("colTitle")</th>
+                    <th>@Model.T("colPerformers")</th>
+                    <th>@Model.T("colProgram")</th>
+                    <th>@Model.T("colStatus")</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var concert in Model.Concerts)
+                {
+                    <tr class="@(concert.IsUpcoming ? "" : "is-past")">
+                        <td>@concert.StartsAt.ToString("dd.MM.yyyy")</td>
+                        <td>@concert.StartsAt.ToString("HH:mm")</td>
+                        <td>@concert.Title</td>
+                        <td>@concert.Performers</td>
+                        <td>@concert.Program</td>
+                        <td>
+                            @if (!concert.IsUpcoming)
+                            {
+                                <span class="badge">@Model.T("past")</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>@Model.T("galleryTitle")</h2>
+    <div class="gallery">
+        <img src="~/images/organ.png" alt="@Model.T("organAlt")" />
+        <img src="~/images/poster.jpg" alt="@Model.T("posterAlt")" />
+    </div>
+</section>
+
+<section id="contacts">
+    <h2>@Model.T("contactsTitle")</h2>
+    <div class="venue-grid">
+        <div>
+            <h3>@Model.T("venueTitle")</h3>
+            <p>@Model.T("address")</p>
+            <p><a href="https://www.instagram.com/ars_magna_organi/" target="_blank" rel="noopener">@@ars_magna_organi</a></p>
+        </div>
+        <div class="map-block">
+            <div class="map">
+                <iframe src="@Model.MapEmbedUrl" title="@Model.T("venueTitle")" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <a class="map-link" href="@Model.MapLinkUrl" target="_blank" rel="noopener">@Model.T("openMap")</a>
+        </div>
+    </div>
+</section>

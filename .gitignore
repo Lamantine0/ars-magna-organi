@@ -1,0 +1,46 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Aa]rtifacts/
+[Pp]ublish/
+[Pp]ublished/
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.bin
+*.dll
+*.exe
+*.pdb
+*.cache
+
+## Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+## Secrets and local configuration
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.key
+.env
+
+## OS files
+.DS_Store
+Thumbs.db
+desktop.ini
