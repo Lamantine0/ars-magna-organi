@@ -18,7 +18,7 @@ public class IndexModel : PageModel
         {
             ["tagline"] = new("Фестываль арганнай музыкі", "Фестиваль органной музыки", "Organ music festival"),
             ["heroDates"] = new("30 мая — 4 кастрычніка 2026", "30 мая — 4 октября 2026", "May 30 – October 4, 2026"),
-            ["heroVenue"] = new("Касцёл Успення Дзевы Марыі, вул. Леніна, 18", "Костёл Успения Девы Марии, ул. Ленина, 18", "Church of the Assumption of the Virgin Mary, 18 Lenina St."),
+            ["heroVenue"] = new("Касцёл Успення Дзевы Марыі, вул. Леніна, 18, Пінск", "Костёл Успения Девы Марии, ул. Ленина, 18, Пинск", "Church of the Assumption of the Virgin Mary, 18 Lenina St., Pinsk"),
             ["navHero"] = new("Галоўная", "Главная", "Home"),
             ["navCities"] = new("Гарады", "Города", "Cities"),
             ["navProgram"] = new("Афіша", "Афиша", "Program"),
@@ -41,7 +41,7 @@ public class IndexModel : PageModel
             ["posterAlt"] = new("Постер фестывалю", "Постер фестиваля", "Festival poster"),
             ["contactsTitle"] = new("Кантакты", "Контакты", "Contacts"),
             ["venueTitle"] = new("Месца правядзення", "Место проведения", "Venue"),
-            ["address"] = new("Касцёл Успення Дзевы Марыі, вул. Леніна, 18", "Костёл Успения Девы Марии, ул. Ленина, 18", "Church of the Assumption of the Virgin Mary, 18 Lenina St."),
+            ["address"] = new("Касцёл Успення Дзевы Марыі, вул. Леніна, 18, Пінск", "Костёл Успения Девы Марии, ул. Ленина, 18, Пинск", "Church of the Assumption of the Virgin Mary, 18 Lenina St., Pinsk"),
             ["openMap"] = new("Адкрыць у Яндекс.Картах", "Открыть в Яндекс.Картах", "Open in Yandex Maps"),
             ["footer"] = new("Ars Magna Organi 2026", "Ars Magna Organi 2026", "Ars Magna Organi 2026")
         };

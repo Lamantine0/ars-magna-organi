@@ -80,7 +80,7 @@ a {
 .hero {
     position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 1.4fr) minmax(260px, 0.8fr);
+    grid-template-columns: minmax(0, 1fr);
     align-items: center;
     gap: 2rem;
     min-height: 70vh;
@@ -104,39 +104,6 @@ a {
     inset: 0;
     background: linear-gradient(90deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.65));
     content: "";
-}
-
-.hero-cities {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    align-content: center;
-    gap: 0.35rem;
-}
-
-.city-stripe {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.6rem 0.75rem;
-    color: #111;
-    background: rgba(255, 255, 255, 0.85);
-    font-size: 0.85rem;
-    letter-spacing: 0.12em;
-    line-height: 1.2;
-    text-align: center;
-    text-transform: uppercase;
-    white-space: nowrap;
-}
-
-.city-stripe:nth-child(3n + 1) {
-    color: #fff;
-    background: var(--coral);
-}
-
-.city-stripe:nth-child(5n) {
-    color: #fff;
-    background: var(--blue);
 }
 
 .hero-title {
@@ -273,12 +240,7 @@ footer {
     }
 
     .hero {
-        grid-template-columns: 1fr;
         min-height: auto;
-    }
-
-    .city-stripe {
-        font-size: 0.7rem;
     }
 
     .hero-title {
